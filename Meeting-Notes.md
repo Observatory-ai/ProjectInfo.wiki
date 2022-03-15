@@ -40,7 +40,7 @@ Here are all our meeting notes.
 -   Greg reach out for her schedule and we will figure out time
     -   Edit: Meetings are Bi-Weekly at 3pm starting January 25th 2022 https://uottawa-ca.zoom.us/j/91757809128?pwd=bWxTdythbWFhT2kxUFVQajZsMHZaZz09
 
-# Our task for next week?
+## Our task for next week?
 
 -   Schedule meetings with Prof Branco
 -   Talk to professor lethbridge about finding someone at the city with exact knowledge of traffic light configurations
