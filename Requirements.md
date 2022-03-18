@@ -14,7 +14,7 @@
 
 ### Services
 - All enabled services should show on home screen
- - if no enabled services, show some text/CTA to tell the user to enable services
+> if no enabled services, show some text/CTA to tell the user to enable services
 - Each service button/panel should have:
  - service logo + service name
  - settings icon, leading to settings page
