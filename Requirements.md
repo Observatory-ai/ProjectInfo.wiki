@@ -42,7 +42,7 @@
 
 ### Data Fields Placement Panel
 
-- x and y axis input
+- x and y-axis input
 - series input
 - filter input
 - sort input
@@ -51,6 +51,11 @@
 
 - two tabs, chart or table
 - chart tab should show the chart (chart title, chart axis titles, legend, etc.)
-- table tab should show a table with same data used to populate chart
+- table tab should show a table with the same data used to populate the chart
 
+### Bar Styling
 
+- chart type dropdown (lets user choose between different chart types
+- chart colors
+- series type
+- tooltip options (what the user sees when they hover over the chart/table)
