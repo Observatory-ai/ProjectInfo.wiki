@@ -10,7 +10,7 @@
 
 ## App Home
 - Opens to custom dashboard screen (graphs/tables from different services)
-- Buttons to change between different dashboard views
+- Buttons/tabs to change between different dashboard views
 
 ### Services
 - All enabled services should show on home screen
