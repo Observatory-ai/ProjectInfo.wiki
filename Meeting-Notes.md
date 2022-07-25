@@ -652,5 +652,43 @@ Meeting April 4th, With Casey
 * Focus on exams after presentation
 
 
+# July 25th, 2022
+
+Meeting May 16th, With Casey
+
+
+## Topics
+* Hackathon weekend
+	- Create MVP
+	- Single service (probably google calendar)
+
+### Casey Comments
+* What might aid us in moving fast, get all of the non real dev stuff out of the way
+	- Dont waste time on logistics or on set up
+	- Only dev work
+* Focus on one google calender integration
+	- Have the one complete flow from start to end done
+	
+# July 25th, 2022
+
+Meeting May 16th, With Casey
+
+
+## Topics
+* Hackathon weekend
+	- Create MVP
+	- Single service (probably google calendar)
+
+### Casey Comments
+* What might aid us in moving fast, get all of the non real dev stuff out of the way
+	- Dont waste time on logistics or on set up
+	- Only dev work
+* Focus on one google calender integration
+	- Have the one complete flow from start to end done
+	
+
+
+
+
 
 
