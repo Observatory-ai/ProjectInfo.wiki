@@ -688,7 +688,7 @@ Meeting May 16th, With Casey
 	
 # September 12th, 2022
 
-Meeting May 16th, With Casey
+Meeting September 12th, With Casey
 
 ## Topics
 * Plan until october 20th
