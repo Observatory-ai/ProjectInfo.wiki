@@ -1,21 +1,30 @@
 # Screens
 
 ## Login Screen
-- Standard login (email, password)
+- The system shall present the user with fields to enter their e-mail and password.
 
 ## Create Account Screen
+- The system shall present the user with fields to create an account.
+
+Fields desired:
 - First name, last name
 - Email
 - Create Password, Confirm password
 
 ## App Home Screen
-- Opens to custom dashboard screen (graphs/tables from different services)
-- Buttons/tabs to change between different dashboard views
-- dashboard should be in the center (taking the most space)
+- The system shall present the user with the home screen upon authentication.
+- The home screen shall present the user with a custom dashboard on the home screen.
+- The custom dashboard shall present the user with graphs from different services.
+- The custom dashboard shall present the user with tables from different services.
+- The home screen shall have tabs or buttons to switch between dashboard views.
+- The custom dashboard should be in the centre of the home screen.
 
-### Services
-- All enabled services should show on home screen
-- if no enabled services, show some text/CTA to tell the user to enable services
+## Nav Bar
+
+## Services
+- The system shall present the user with a list of services that they can connect to.
+- The system shall present the user with a list of services that they are connected to.
+- The system shall present a call to action informing the user to enable services if they are not connected to any.
 
 #### Service button/panel
  - service logo + service name
