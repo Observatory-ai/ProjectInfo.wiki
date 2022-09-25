@@ -27,21 +27,25 @@ Fields desired:
 - The system shall present a call to action informing the user to enable services if they are not connected to any.
 
 #### Service button/panel
- - service logo + service name
- - settings icon, leading to the settings page
- - on/off switch (removes graphs/tables associated with the service
+ - The services page shall have a name and logo representing each individual service.
+ - The services page shall have a settings icon which leads to the settings page.
+ - A service shall have an on/off switch to toggle connection to the service.
 
 ### Charts
 
-- Each chart should be its own component
-- Charts can be: Pie, Line, Bar graphs, etc., or scatter plots. The type of graphs can be increased
-- Tables are also a type of chart
-- Charts should be resizable (think excel charts)
-- Double-clicking on a chart should take the user to the Create/Edit Chart screen
+- Each chart on the dashboard should be its own component.
+- A chart shall be in the form of a Pie chart, Line chart, Bar graphs, scatter plots, or tables.
+- A Chart should be resizable.
+- When double-clicking on a chart, the system should take the user to the Create/Edit Chart screen
 
 ## Create/Edit Chart Screen
 
-- Four main panels: Data Fields (what the user chooses from to be plotted), Data Fields Placement (where the user inputs the fields to be graphed), the Final Chart preview, and Bar Styling.
+- The system shall have four steps to create a new chart.
+- The first step shall prompt the user to select which data fields shall be plotted.
+- The second step shall prompt the user to specify how the data should be visualized.
+- The third step shall prompt the user to modify the styling choices on their data visualization.
+- The fourth step shall showcase the user a preview of how they can expect the data to be visualized.
+
 
 ### Data Fields Panel
 
