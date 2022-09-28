@@ -3,8 +3,11 @@ Observatory AI is a web application built for teams and individuals who would li
 
 ## Team Members & Roles
 Mark-Olivier Poulin: Backend developer, frontend developer
+
 Greg Price: Data analyst, backend developer
+
 Soorya Saravanapavan: Project Manager, QA developer, frontend developer
+
 Hrithik Shah: Frontend developer, data analyst
 
 ## Outline
