@@ -46,29 +46,23 @@ Fields desired:
 - The third step shall prompt the user to modify the styling choices on their data visualization.
 - The fourth step shall showcase the user a preview of how they can expect the data to be visualized.
 
-
 ### Data Fields Panel
-
-- Service choice dropdown, shows only enabled and connected services
-- Search input, to search fields
-- List of fields to choose from
+- The system shall showcase a list of all available data fields that the user can select.
+- The system shall only show enabled or connected services.
+- The system shall showcase available data fields in the form of a dropdown menu.
+- The system shall have a search input to search available data fields.
 
 ### Data Fields Placement Panel
 
-- x and y-axis input
-- series input
-- filter input
-- sort input
+- The system shall request the user to specify how they want their data to be represented.
+- The system shall ask the user the type of graph that they would like to showcase their data in.
+- The system should ask which data belongs in the x or y axis.
+- The system should ask the user to group data in series.
+
+### Bar Styling
+- The system shall present the user with options to change the chart colour.
+- The system shall request the user to add titles and labels.
 
 ### Final Chart Preview
 
-- two tabs, chart or table
-- chart tab should show the chart (chart title, chart axis titles, legend, etc.)
-- table tab should show a table with the same data used to populate the chart
-
-### Bar Styling
-
-- chart type dropdown (lets user choose between different chart types
-- chart colors
-- series type
-- tooltip options (what the user sees when they hover over the chart/table)
+- The system should have two views, wherein the data is showcased in table form, as well as chart form if applicable.
