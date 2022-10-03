@@ -12,7 +12,6 @@ Hrithik Shah: Frontend developer, data analyst
 
 ## Outline
 
-
 ## Objectives
 
 ## Requirements
