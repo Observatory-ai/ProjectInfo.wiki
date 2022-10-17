@@ -1,4 +1,10 @@
-# Screens
+# Key Requirements
+- The system shall allow an end user to connect to third party APIs to request data.
+- The system shall secure end users' data from unauthorized access.
+- The system shall allow users to create graphs and tables using requested data from APIs.
+- The system shall contain customized dashboards showing key information to the end user.
+
+# UI Layout Requirements
 
 ## Login Screen
 - The system shall present the user with fields to enter their e-mail and password.
