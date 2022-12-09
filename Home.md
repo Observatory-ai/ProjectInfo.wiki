@@ -18,5 +18,11 @@ Hrithik Shah: Frontend developer, data analyst
 See the [requirements page](https://github.com/Observatory-ai/ProjectInfo/wiki/Requirements).
 
 ## Anticipated Architecture
+Backend architecture:
+![image](https://user-images.githubusercontent.com/22829034/206811169-ee01cee6-0773-4e25-a594-90dc740a8f88.png)
+
+Frontend architecture:
+![image](https://user-images.githubusercontent.com/22829034/206811220-47f4fd47-0cbc-4fb4-842f-97ee73b4e3f1.png)
+
 
 ## Anticipated Risks
